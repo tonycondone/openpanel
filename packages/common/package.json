@@ -15,7 +15,7 @@
     "ramda": "^0.29.1",
     "slugify": "^1.6.6",
     "superjson": "^1.13.3",
-    "ua-parser-js": "^1.0.37",
+    "ua-parser-js": "^1.0.42",
     "unique-names-generator": "^4.7.1"
   },
   "devDependencies": {
